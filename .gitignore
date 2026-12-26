@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Local JSON data and temporary files
+# warehouse.json создаётся автоматически на каждом компьютере
+data/warehouse.json
+data/*.tmp
+*.log
