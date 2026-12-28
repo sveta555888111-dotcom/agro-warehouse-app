@@ -1,8 +1,5 @@
-"""Расчёт сводных показателей склада."""
-
 from src.storage.json_storage import JsonStorage
 from src.services.stock_utils import calculate_balance
-
 
 class AnalyticsService:
     def __init__(self, storage: JsonStorage):

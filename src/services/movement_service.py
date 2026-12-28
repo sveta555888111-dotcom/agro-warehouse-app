@@ -1,11 +1,7 @@
-"""Регистрация поступления/расхода и получение истории операций."""
-
 from datetime import date
 import math
-
 from src.storage.json_storage import JsonStorage
 from src.services.stock_utils import calculate_balance
-
 
 class MovementService:
     INCOMING = "Поступление"

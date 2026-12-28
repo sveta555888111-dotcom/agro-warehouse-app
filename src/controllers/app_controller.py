@@ -1,12 +1,8 @@
-"""Контроллер: предоставляет данные и действия Python для QML."""
-
 from PySide6.QtCore import QObject, Property, Signal, Slot
-
 from src.services.analytics_service import AnalyticsService
 from src.services.material_service import MaterialService
 from src.services.movement_service import MovementService
 from src.storage.json_storage import StorageError
-
 
 class AppController(QObject):
     materialsChanged = Signal()

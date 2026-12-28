@@ -1,6 +1,3 @@
-"""Вспомогательные функции для расчёта складских остатков."""
-
-
 def calculate_balance(movements: list[dict], material_id: int) -> float:
     balance = 0.0
     for movement in movements:
