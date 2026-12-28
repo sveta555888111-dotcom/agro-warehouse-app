@@ -1,10 +1,6 @@
-"""CRUD-операции, поиск и фильтрация материалов."""
-
 import math
-
 from src.storage.json_storage import JsonStorage
 from src.services.stock_utils import calculate_balance
-
 
 class MaterialService:
     def __init__(self, storage: JsonStorage):
