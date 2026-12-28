@@ -1,7 +1,4 @@
-"""Модель материала, который хранится на складе."""
-
 from dataclasses import dataclass
-
 
 @dataclass
 class Material:

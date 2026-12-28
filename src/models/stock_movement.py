@@ -1,7 +1,4 @@
-"""Модель операции поступления или расхода материала."""
-
 from dataclasses import dataclass
-
 
 @dataclass
 class StockMovement:
